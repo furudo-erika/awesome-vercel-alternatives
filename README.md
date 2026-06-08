@@ -2,6 +2,18 @@
 
 A curated list of notable alternatives to [Vercel](https://vercel.com/), the popular platform for frontend framework deployment, serverless functions, and global edge infrastructure.
 
+> Building AI apps with Claude Code, Codex, or your favorite API client?
+>
+> Try **[Blackmagic AI](https://blackmagic.engineering/?utm_source=github&utm_medium=awesome-list&utm_campaign=postman-alternatives&utm_content=cta-text)**, an OpenAI-compatible gateway and cheaper OpenRouter alternative. Use one API key, prepaid credits, and top models while cutting AI model costs by up to 50%.
+
+</br>
+
+[<img width="1490" height="915" alt="Blackmagic AI OpenAI-compatible gateway dashboard" src="https://github.com/user-attachments/assets/af41beba-3fe0-4409-bfd6-03c6617a6ab1" />](https://blackmagic.engineering/?utm_source=github&utm_medium=awesome-list&utm_campaign=postman-alternatives&utm_content=cta-image)
+
+</br>
+
+> **[Compare model pricing](https://blackmagic.engineering/models?utm_source=github&utm_medium=awesome-list&utm_campaign=postman-alternatives&utm_content=cta-pricing)**
+
 ## What is Vercel?
 
 [Vercel](https://vercel.com/) has emerged as a leading platform, particularly favored by frontend developers using frameworks like Next.js (which Vercel develops), React, Vue, Svelte, Angular, and others. Its core proposition revolves around an optimized workflow and infrastructure for building and deploying modern web applications:
